@@ -5,7 +5,7 @@ shell: bash
 env:
   vaultVariables:
     # DevOps GitHub connection PAT (needs contents:write on this repo). Same secret as oshilog-api.
-    GITHUB_TOKEN: ocid1.vaultsecret.oc1.ap-chuncheon-1.amaaaaaakdd3moqac5wnbcgqhhfersgvcuywb23my22qvl7372k6dr257kla
+    GITHUB_TOKEN: ocid1.vaultsecret.oc1.ap-chuncheon-1.amaaaaaakdd3moqaumxkxgbobmtl23aimkqkr5w74okdohlbqoucrn6k7jna
 failImmediatelyOnError: true
 steps:
   - type: Command
