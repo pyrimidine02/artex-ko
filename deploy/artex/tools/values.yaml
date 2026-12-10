@@ -44,8 +44,8 @@ dataPersistence:
   storageClass: oci-bv-retain
   size: 50Gi
   sharedWithPostgres: true
-  # chart 3.0.0: every PVC states its backup. none = operator decision (infra-platform D-023)
-  backup: none
+  # Grade B (infra-platform D-053, replaces D-023): weekly OCI volume backup, two kept (volume_backup.tf).
+  backup: B
 resources:
   requests:
     cpu: 100m
@@ -65,7 +65,7 @@ postgres:
   persistence:
     storageClass: oci-bv-retain
     size: 50Gi
-    backup: none
+    backup: B # same PVC as above (sharedWithPostgres)
 redis:
   enabled: false
 # artex 는 FLB 가 아니라 Cloudflare Tunnel 로 들어온다. 차트 Ingress 는 끈다.
